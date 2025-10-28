@@ -1,0 +1,17 @@
+﻿  homework1.cpp
+C:\Users\Viki\Documents\OOP\homework1\homework1\homework1.cpp(14,32): warning C4081: expected 'newline'; found ';'
+C:\Users\Viki\Documents\OOP\homework1\homework1\homework1.cpp(79,17): warning C4244: 'initializing': conversion from 'std::streamoff' to 'int', possible loss of data
+C:\Users\Viki\Documents\OOP\homework1\homework1\homework1.cpp(81,15): warning C4244: 'initializing': conversion from 'std::streamoff' to 'int', possible loss of data
+C:\Users\Viki\Documents\OOP\homework1\homework1\homework1.cpp(176,32): warning C4267: 'initializing': conversion from 'size_t' to 'int', possible loss of data
+C:\Users\Viki\Documents\OOP\homework1\homework1\homework1.cpp(235,70): warning C4267: '=': conversion from 'size_t' to 'unsigned int', possible loss of data
+C:\Users\Viki\Documents\OOP\homework1\homework1\homework1.cpp(236,128): warning C4267: 'argument': conversion from 'size_t' to 'int', possible loss of data
+C:\Users\Viki\Documents\OOP\homework1\homework1\homework1.cpp(262,12): warning C4267: 'return': conversion from 'size_t' to 'int', possible loss of data
+C:\Users\Viki\Documents\OOP\homework1\homework1\homework1.cpp(325,51): warning C4267: 'argument': conversion from 'size_t' to 'int', possible loss of data
+C:\Users\Viki\Documents\OOP\homework1\homework1\homework1.cpp(350,6): warning C4267: 'argument': conversion from 'size_t' to 'int', possible loss of data
+C:\Users\Viki\Documents\OOP\homework1\homework1\homework1.cpp(381,47): warning C4267: 'initializing': conversion from 'size_t' to 'int', possible loss of data
+C:\Users\Viki\Documents\OOP\homework1\homework1\homework1.cpp(382,32): warning C4267: 'initializing': conversion from 'size_t' to 'int', possible loss of data
+C:\Users\Viki\Documents\OOP\homework1\homework1\homework1.cpp(405,20): warning C4267: '=': conversion from 'size_t' to 'int', possible loss of data
+C:\Users\Viki\Documents\OOP\homework1\homework1\homework1.cpp(423,14): warning C4267: '=': conversion from 'size_t' to 'int', possible loss of data
+C:\Users\Viki\Documents\OOP\homework1\homework1\homework1.cpp(487,28): warning C4267: '=': conversion from 'size_t' to 'int', possible loss of data
+C:\Users\Viki\Documents\OOP\homework1\homework1\homework1.cpp(507,14): warning C4267: '=': conversion from 'size_t' to 'int', possible loss of data
+  homework1.vcxproj -> C:\Users\Viki\Documents\OOP\homework1\x64\Debug\homework1.exe
